@@ -1,28 +1,47 @@
-# Privacy Policy — Collins Cartel Macro
 
-Last updated: December 11, 2026
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy Policy - Collins Cartel Macro</title>
+<style>
+body {
+  font-family: Arial, sans-serif;
+  max-width: 800px;
+  margin: 40px auto;
+  padding: 20px;
+  line-height: 1.7;
+  color: #eeeeee;
+  background: #111111;
+}
+h1, h2 { color: #ffffff; }
+</style>
+</head>
+<body>
+<h1>Privacy Policy — Collins Cartel Macro</h1>
+<p>Last updated: December 11, 2026</p>
 
-Collins Cartel Macro is a desktop utility with customizable input controls and crosshair settings.
+<p>Collins Cartel Macro is a desktop utility with customizable input controls and crosshair settings.</p>
 
-## Information We Use
+<h2>Information We Use</h2>
+<p>When you choose to sign in with Roblox, the application requests basic account authentication through Roblox OAuth, using OpenID and Profile permissions.</p>
 
-When you choose to sign in with Roblox, the application requests basic account authentication through Roblox OAuth, using the OpenID and Profile permissions.
+<ul>
+<li>Verify your Roblox account.</li>
+<li>Check membership in the Collins Cartel Roblox community.</li>
+<li>Manage access to the application.</li>
+</ul>
 
-We use this information to:
-- Verify your Roblox account.
-- Check membership in the Collins Cartel Roblox community.
-- Manage access to the application.
+<p>We do not ask for your Roblox password or store your Roblox login credentials.</p>
 
-We do not ask for your Roblox password or store your Roblox login credentials.
+<h2>Information Sharing</h2>
+<p>Account information is used for authentication and access management. We do not sell personal information.</p>
 
-## Information Sharing
+<h2>Data Security</h2>
+<p>We take reasonable steps to protect information handled by the application. No online service can guarantee absolute security.</p>
 
-Account information is used only for authentication and access management. We do not sell personal information.
-
-## Data Security
-
-We take reasonable steps to protect information handled by the application. No online service can guarantee absolute security.
-
-## Contact
-
-For privacy questions, contact the Collins Cartel Macro project administrator through the official project support channel.
+<h2>Contact</h2>
+<p>For privacy questions, contact the Collins Cartel Macro project administrator through the official project support channel.</p>
+</body>
+</html>
